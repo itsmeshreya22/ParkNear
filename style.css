@@ -1,0 +1,284 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #24372c;
+    background: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px 7%;
+    background: #164b35;
+    color: white;
+}
+
+header h2 {
+    font-size: 26px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #bce7c6;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #eaf7ed, #cfe8d4);
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    margin-bottom: 15px;
+}
+
+.hero span {
+    color: #27804e;
+}
+
+.hero p {
+    margin-bottom: 25px;
+    color: #53685a;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #24764b;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #164b35;
+}
+
+.section {
+    padding: 65px 7%;
+}
+
+.section h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.alternate {
+    background: #f1f8f2;
+}
+
+#searchInput,
+#locationFilter {
+    width: 100%;
+    max-width: 350px;
+    padding: 13px;
+    margin: 10px 8px 20px 0;
+    border: 1px solid #cbd9ce;
+    border-radius: 8px;
+    background: white;
+    font-size: 15px;
+}
+
+#parkCount {
+    color: #66766b;
+    margin-bottom: 15px;
+}
+
+.park-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.park-card {
+    padding: 22px;
+    border: 1px solid #e0e9e1;
+    border-radius: 14px;
+    background: white;
+    box-shadow: 0 5px 18px #183e2510;
+}
+
+.park-card h3 {
+    color: #1c603d;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.park-card p {
+    margin: 7px 0;
+    color: #627267;
+}
+
+.park-card button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.park-card button.selected {
+    background: #dcefe0;
+    color: #164b35;
+}
+
+#comparisonPlaceholder {
+    color: #66766b;
+    margin-bottom: 15px;
+}
+
+.comparison-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: 14px;
+    border: 1px solid #dce8de;
+    text-align: left;
+}
+
+.comparison-table th {
+    background: #e2f1e5;
+}
+
+.calculator {
+    max-width: 550px;
+    padding: 25px;
+    border: 1px solid #dce8de;
+    border-radius: 14px;
+    background: #f8fcf8;
+}
+
+.calculator label {
+    display: block;
+    margin: 15px 0 6px;
+    font-weight: bold;
+}
+
+.calculator input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd9ce;
+    border-radius: 8px;
+}
+
+.calculator button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.cost-card {
+    margin-top: 18px;
+    padding: 18px;
+    border: 1px solid #dce8de;
+    border-radius: 10px;
+    background: white;
+}
+
+.cost-card h4 {
+    margin-bottom: 8px;
+    color: #1c603d;
+}
+
+.total {
+    color: #24764b;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.not-calculated {
+    color: #9a5c19;
+    font-weight: bold;
+}
+
+.warning {
+    color: #b42318;
+    margin-top: 12px;
+}
+
+footer {
+    padding: 35px 20px;
+    text-align: center;
+    background: #164b35;
+    color: white;
+}
+
+footer p {
+    margin-top: 8px;
+    color: #d8e8dc;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 900px) {
+    .park-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 5%;
+    }
+
+    nav {
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 70px 20px;
+    }
+
+    .section {
+        padding: 45px 5%;
+    }
+
+    .park-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #searchInput,
+    #locationFilter {
+        max-width: 100%;
+        margin-right: 0;
+    }
+}
